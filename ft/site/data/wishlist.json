@@ -1,0 +1,31 @@
+{
+ "wishlist": [
+  {
+   "title": "It Takes Two",
+   "url": "https://store.steampowered.com/app/1426210",
+   "interested": [
+    "placeholder-alpha",
+    "placeholder-bravo"
+   ],
+   "notes": "Strictly two-player co-op, so buyers need to pair up."
+  },
+  {
+   "title": "Lethal Company",
+   "url": "https://store.steampowered.com/app/1966720",
+   "interested": [
+    "placeholder-charlie",
+    "placeholder-delta",
+    "placeholder-alpha"
+   ],
+   "notes": "Three interested; worth waiting for a discount."
+  },
+  {
+   "title": "Helldivers 2",
+   "url": "https://store.steampowered.com/app/553850",
+   "interested": [
+    "placeholder-delta"
+   ],
+   "notes": "Needs a squad of four for the full experience."
+  }
+ ]
+}
