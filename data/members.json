@@ -6,7 +6,7 @@
       "steamid64": "76561199132839009",
       "avatar": "",
       "registered": "2026-12-01",
-      "status": "pending",
+      "status": "error",
       "game_count": 0
     },
     {
@@ -15,7 +15,7 @@
       "steamid64": "76561199426986827",
       "avatar": "",
       "registered": "2026-12-02",
-      "status": "pending",
+      "status": "error",
       "game_count": 0
     }
   ],
