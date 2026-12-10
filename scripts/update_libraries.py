@@ -33,10 +33,9 @@ def fetch_member(member):
     if "games" not in owned:
         return None, ""
     games = owned.get("games") or []
-    summary = steam_get("ISteamUser", "GetPlayerSummaries", {
-        "steamids": steamid
-    }).get("response", {}).get("players", [])
-    avatar = summary[0].get("avatarfull", "") if summary else ""
+    # Avatar lookup is intentionally omitted: owned-game sync must not fail
+    # because a profile-summary response has an unexpected shape.
+    avatar = member.get("avatar", "")
     normalized = [{
         "appid": int(game["appid"]),
         "name": game.get("name") or f"App {game['appid']}",
@@ -85,10 +84,22 @@ def main():
                 print(f"{member['name']}: fetched {len(games)} games")
         except urllib.error.HTTPError as error:
             member["status"] = "error"
+            member["game_count"] = 0
+            libraries[member_id] = {
+                "status": "error",
+                "last_updated": datetime.now(timezone.utc).isoformat(),
+                "games": [],
+            }
             print(f"{member['name']}: Steam API returned HTTP {error.code}")
         except Exception as error:
             member["status"] = "error"
-            print(f"{member['name']}: {error}")
+            member["game_count"] = 0
+            libraries[member_id] = {
+                "status": "error",
+                "last_updated": datetime.now(timezone.utc).isoformat(),
+                "games": [],
+            }
+            print(f"{member['name']}: {type(error).__name__}: {error!r}")
         time.sleep(1)
     data["libraries"] = libraries
     MEMBERS_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
