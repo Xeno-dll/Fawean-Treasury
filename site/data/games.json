@@ -1,0 +1,330 @@
+{
+ "generated": "SAMPLE DATA",
+ "games": [
+  {
+   "id": 730,
+   "name": "Counter-Strike 2",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-01",
+   "price": 0
+  },
+  {
+   "id": 570,
+   "name": "Dota 2",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-02",
+   "price": 0
+  },
+  {
+   "id": 620,
+   "name": "Portal 2",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-03",
+   "price": 999
+  },
+  {
+   "id": 550,
+   "name": "Left 4 Dead 2",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-04",
+   "price": 999
+  },
+  {
+   "id": 4000,
+   "name": "Garry's Mod",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Valve"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-05",
+   "price": 999
+  },
+  {
+   "id": 292030,
+   "name": "The Witcher 3: Wild Hunt",
+   "owners": [
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-06",
+   "price": 3999
+  },
+  {
+   "id": 1091500,
+   "name": "Cyberpunk 2077",
+   "owners": [
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-07",
+   "price": 5999
+  },
+  {
+   "id": 105600,
+   "name": "Terraria",
+   "owners": [
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Re-Logic"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-08",
+   "price": 999
+  },
+  {
+   "id": 413150,
+   "name": "Stardew Valley",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "ConcernedApe"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-09",
+   "price": 1499
+  },
+  {
+   "id": 252490,
+   "name": "Rust",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Facepunch Studios"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-10",
+   "price": 3999
+  },
+  {
+   "id": 346110,
+   "name": "ARK: Survival Evolved",
+   "owners": [
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Studio Wildcard"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-11",
+   "price": 4999
+  },
+  {
+   "id": 271590,
+   "name": "Grand Theft Auto V",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Rockstar Games"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-12",
+   "price": 2999
+  },
+  {
+   "id": 1245620,
+   "name": "ELDEN RING",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Bandai Namco"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-13",
+   "price": 5999
+  },
+  {
+   "id": 367520,
+   "name": "Hollow Knight",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Team Cherry"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-14",
+   "price": 1499
+  },
+  {
+   "id": 322330,
+   "name": "Don't Starve Together",
+   "owners": [
+    "placeholder-bravo"
+   ],
+   "publishers": [
+    "Klei Entertainment"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-15",
+   "price": 1499
+  },
+  {
+   "id": 244850,
+   "name": "Space Engineers",
+   "owners": [
+    "placeholder-bravo",
+    "placeholder-charlie"
+   ],
+   "publishers": [
+    "Keen Software House"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-16",
+   "price": 2499
+  },
+  {
+   "id": 892970,
+   "name": "Valheim",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie"
+   ],
+   "publishers": [
+    "Coffee Stain Publishing"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-17",
+   "price": 1999
+  },
+  {
+   "id": 548430,
+   "name": "Deep Rock Galactic",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Coffee Stain Publishing"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-18",
+   "price": 2999
+  },
+  {
+   "id": 1086940,
+   "name": "Baldur's Gate 3",
+   "owners": [
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Larian Studios"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-19",
+   "price": 5999
+  },
+  {
+   "id": 108600,
+   "name": "Project Zomboid",
+   "owners": [
+    "placeholder-alpha",
+    "placeholder-charlie"
+   ],
+   "publishers": [
+    "The Indie Stone"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-20",
+   "price": 1999
+  },
+  {
+   "id": 252950,
+   "name": "Rocket League",
+   "owners": [
+    "placeholder-bravo",
+    "placeholder-charlie",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Psyonix"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-21",
+   "price": 0
+  },
+  {
+   "id": 1172470,
+   "name": "Apex Legends",
+   "owners": [
+    "placeholder-bravo",
+    "placeholder-delta"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
+   "genres": [],
+   "first_seen": "2026-01-22",
+   "price": 0
+  }
+ ]
+}

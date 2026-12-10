@@ -1,0 +1,6 @@
+{
+  "_help": "Administrative registry. Add one object per member. library_visibility: 'public' or 'hidden'. 'notes' is never copied to the site, but IS visible to anyone who can read this repo.",
+  "members": [
+    {"username": "Example Member", "steamid64": "76561190000000000", "avatar": "", "notes": "placeholder - replace", "registered": "2026-01-01", "library_visibility": "public"}
+  ]
+}

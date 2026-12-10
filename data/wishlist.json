@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "title": "Example Wishlist Game",
+      "store_url": "https://store.steampowered.com/",
+      "interested": [
+        "Sample Member One"
+      ],
+      "notes": "Placeholder entry \u2014 replace or remove this example."
+    }
+  ],
+  "notice": "Placeholder data. Edit this file to maintain the Imperial Wishlist."
+}

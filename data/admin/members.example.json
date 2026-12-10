@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "id": "sample-member-01",
+      "name": "Sample Member One",
+      "steamid64": "76561198000000001",
+      "registered": "2026-12-01",
+      "notes": "Example only; do not use real private notes in a public repository."
+    },
+    {
+      "id": "sample-member-02",
+      "name": "Sample Member Two",
+      "steamid64": "76561198000000002",
+      "registered": "2026-12-02",
+      "notes": ""
+    }
+  ],
+  "instructions": "Copy the safe fields into data/members.json for the public site. Do not commit private admin notes to a public repository."
+}
