@@ -6,8 +6,8 @@
       "steamid64": "76561199132839009",
       "avatar": "",
       "registered": "2026-12-01",
-      "status": "available",
-      "game_count": 144
+      "status": "pending",
+      "game_count": 0
     },
     {
       "id": "leaf",
@@ -15,62 +15,10 @@
       "steamid64": "76561199426986827",
       "avatar": "",
       "registered": "2026-12-02",
-      "status": "available",
-      "game_count": 12
-    },
-    {
-      "id": "sample-member-03",
-      "name": "Sample Member Three",
-      "steamid64": "76561198000000003",
-      "avatar": "",
-      "registered": "2026-12-03",
-      "status": "private",
+      "status": "pending",
       "game_count": 0
     }
   ],
-  "libraries": {
-    "sample-member-01": {
-      "status": "available",
-      "last_updated": "2026-12-09T00:00:00Z",
-      "games": [
-        {
-          "appid": 394360,
-          "name": "Hearts of Iron IV",
-          "playtime_forever": 12000
-        },
-        {
-          "appid": 236850,
-          "name": "Europa Universalis IV",
-          "playtime_forever": 8000
-        },
-        {
-          "appid": 105600,
-          "name": "Terraria",
-          "playtime_forever": 3000
-        }
-      ]
-    },
-    "sample-member-02": {
-      "status": "available",
-      "last_updated": "2026-12-09T00:00:00Z",
-      "games": [
-        {
-          "appid": 394360,
-          "name": "Hearts of Iron IV",
-          "playtime_forever": 5000
-        },
-        {
-          "appid": 105600,
-          "name": "Terraria",
-          "playtime_forever": 1500
-        }
-      ]
-    },
-    "sample-member-03": {
-      "status": "private",
-      "last_updated": null,
-      "games": []
-    }
-  },
-  "notice": "All entries in this file are fictional demonstration data. Replace them with real member records before publishing."
+  "libraries": {},
+  "notice": "Member records are maintained by the Treasury administrator. Steam libraries are refreshed automatically."
 }
