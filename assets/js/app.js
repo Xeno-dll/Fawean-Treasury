@@ -22,7 +22,7 @@ function buildGames(members,libraries){
  for(const [id,lib] of Object.entries(libraries)){if(lib.status!=="available")continue;for(const game of lib.games||[]){const key=String(game.appid);if(!map.has(key))map.set(key,{appid:game.appid,name:game.name,owners:[],publishers:[]});map.get(key).owners.push(byId.get(id)||id);}}
  return [...map.values()].map(g=>({...g,owner_count:g.owners.length})).sort((a,b)=>b.owner_count-a.owner_count||a.name.localeCompare(b.name));
 }
-async function loadBase(){const [membersData,gamesData,wishlistData]=await Promise.all([getJSON(DATA.members),getJSON(DATA.games),getJSON(DATA.wishlist)]);return {members:membersData.members||[],libraries:membersData.libraries||{},games:gamesData.games||[],wishlist:wishlistData.items||[]};}
+async function loadBase(){const [membersData,wishlistData]=await Promise.all([getJSON(DATA.members),getJSON(DATA.wishlist)]);const members=membersData.members||[],libraries=membersData.libraries||{};return {members,libraries,games:buildGames(members,libraries),wishlist:wishlistData.items||[]};}
 function renderOverview(d){
  const available=d.members.filter(m=>m.status==="available").length, records=d.games.reduce((n,g)=>n+(g.owner_count||0),0);
  $("#overview-stats").innerHTML=stat("Registered members",d.members.length)+stat("Unique games",d.games.length)+stat("Ownership records",records)+stat("Available libraries",available);
