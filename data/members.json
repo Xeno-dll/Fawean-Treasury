@@ -7,16 +7,16 @@
       "avatar": "",
       "registered": "2026-12-01",
       "status": "available",
-      "game_count": 3
+      "game_count": 144
     },
     {
-      "id": "sample-member-02",
-      "name": "Sample Member Two",
-      "steamid64": "76561198000000002",
+      "id": "leaf",
+      "name": "Leaf",
+      "steamid64": "76561199426986827",
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 2
+      "game_count": 12
     },
     {
       "id": "sample-member-03",
