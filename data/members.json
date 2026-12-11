@@ -16,7 +16,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 22
+      "game_count": 23
     },
     {
       "id": "mini",
@@ -34,7 +34,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 26
+      "game_count": 27
     },
     {
       "id": "kuzucuk",
@@ -43,13 +43,13 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 83
+      "game_count": 84
     }
   ],
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-10T19:00:13.017167+00:00",
+      "last_updated": "2026-12-11T19:46:05.948676+00:00",
       "games": [
         {
           "appid": 20,
@@ -1005,7 +1005,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-10T19:00:14.230566+00:00",
+      "last_updated": "2026-12-11T19:46:07.243532+00:00",
       "games": [
         {
           "appid": 730,
@@ -1031,6 +1031,11 @@
           "appid": 204360,
           "name": "Castle Crashers",
           "playtime_forever": 621
+        },
+        {
+          "appid": 204450,
+          "name": "Call of Juarez Gunslinger",
+          "playtime_forever": 0
         },
         {
           "appid": 254100,
@@ -1105,7 +1110,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 50
+          "playtime_forever": 95
         },
         {
           "appid": 3527290,
@@ -1121,7 +1126,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-10T19:00:15.579891+00:00",
+      "last_updated": "2026-12-11T19:46:08.527423+00:00",
       "games": [
         {
           "appid": 730,
@@ -1196,7 +1201,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 359
+          "playtime_forever": 402
         },
         {
           "appid": 2551020,
@@ -1227,7 +1232,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-10T19:00:16.779951+00:00",
+      "last_updated": "2026-12-11T19:46:09.788371+00:00",
       "games": [
         {
           "appid": 730,
@@ -1242,7 +1247,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 4849
+          "playtime_forever": 4850
         },
         {
           "appid": 204450,
@@ -1263,6 +1268,11 @@
           "appid": 291550,
           "name": "Brawlhalla",
           "playtime_forever": 32
+        },
+        {
+          "appid": 304430,
+          "name": "INSIDE",
+          "playtime_forever": 56
         },
         {
           "appid": 322170,
@@ -1342,12 +1352,12 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 1111
+          "playtime_forever": 1155
         },
         {
           "appid": 2881650,
           "name": "Content Warning",
-          "playtime_forever": 202
+          "playtime_forever": 203
         },
         {
           "appid": 3527290,
@@ -1363,7 +1373,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-10T19:00:18.035761+00:00",
+      "last_updated": "2026-12-11T19:46:11.151364+00:00",
       "games": [
         {
           "appid": 500,
@@ -1393,7 +1403,7 @@
         {
           "appid": 219150,
           "name": "Hotline Miami",
-          "playtime_forever": 2
+          "playtime_forever": 16
         },
         {
           "appid": 223470,
@@ -1418,7 +1428,7 @@
         {
           "appid": 268910,
           "name": "Cuphead",
-          "playtime_forever": 1632
+          "playtime_forever": 1634
         },
         {
           "appid": 274170,
@@ -1538,7 +1548,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2096
+          "playtime_forever": 2170
         },
         {
           "appid": 978520,
@@ -1573,7 +1583,7 @@
         {
           "appid": 1229490,
           "name": "ULTRAKILL",
-          "playtime_forever": 1173
+          "playtime_forever": 1192
         },
         {
           "appid": 1252780,
@@ -1696,6 +1706,11 @@
           "playtime_forever": 0
         },
         {
+          "appid": 2494960,
+          "name": "Bopl Battle Demo",
+          "playtime_forever": 44
+        },
+        {
           "appid": 2551020,
           "name": "One-armed robber",
           "playtime_forever": 1113
@@ -1778,7 +1793,7 @@
         {
           "appid": 5335510,
           "name": "Moon Sweepers",
-          "playtime_forever": 341
+          "playtime_forever": 347
         }
       ]
     }

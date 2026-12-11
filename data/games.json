@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-10T19:00:19.037897+00:00",
+  "updated_at": "2026-12-11T19:46:12.153312+00:00",
   "games": [
+    {
+      "appid": 2494960,
+      "name": "Bopl Battle Demo",
+      "owner_count": 5,
+      "owners": [
+        "Xeno von Faw",
+        "Leaf",
+        "Mini",
+        "buluttanu3",
+        "Kuzucuk"
+      ]
+    },
     {
       "appid": 3527290,
       "name": "PEAK",
@@ -16,17 +28,6 @@
     {
       "appid": 945360,
       "name": "Among Us",
-      "owner_count": 4,
-      "owners": [
-        "Xeno von Faw",
-        "Leaf",
-        "Mini",
-        "buluttanu3"
-      ]
-    },
-    {
-      "appid": 2494960,
-      "name": "Bopl Battle Demo",
       "owner_count": 4,
       "owners": [
         "Xeno von Faw",
@@ -87,6 +88,16 @@
         "Xeno von Faw",
         "Leaf",
         "Mini",
+        "buluttanu3"
+      ]
+    },
+    {
+      "appid": 204450,
+      "name": "Call of Juarez Gunslinger",
+      "owner_count": 3,
+      "owners": [
+        "Xeno von Faw",
+        "Leaf",
         "buluttanu3"
       ]
     },
@@ -224,15 +235,6 @@
       "owners": [
         "Xeno von Faw",
         "Kuzucuk"
-      ]
-    },
-    {
-      "appid": 204450,
-      "name": "Call of Juarez Gunslinger",
-      "owner_count": 2,
-      "owners": [
-        "Xeno von Faw",
-        "buluttanu3"
       ]
     },
     {
@@ -386,6 +388,15 @@
       "owners": [
         "Xeno von Faw",
         "Kuzucuk"
+      ]
+    },
+    {
+      "appid": 304430,
+      "name": "INSIDE",
+      "owner_count": 2,
+      "owners": [
+        "Xeno von Faw",
+        "buluttanu3"
       ]
     },
     {
@@ -1290,14 +1301,6 @@
       "owner_count": 1,
       "owners": [
         "Kuzucuk"
-      ]
-    },
-    {
-      "appid": 304430,
-      "name": "INSIDE",
-      "owner_count": 1,
-      "owners": [
-        "Xeno von Faw"
       ]
     },
     {
