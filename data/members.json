@@ -7,7 +7,7 @@
       "avatar": "",
       "registered": "2026-12-01",
       "status": "available",
-      "game_count": 190
+      "game_count": 192
     },
     {
       "id": "leaf",
@@ -16,7 +16,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 23
+      "game_count": 25
     },
     {
       "id": "mini",
@@ -25,7 +25,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 20
+      "game_count": 21
     },
     {
       "id": "eray",
@@ -34,7 +34,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 27
+      "game_count": 29
     },
     {
       "id": "kuzucuk",
@@ -43,13 +43,13 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 84
+      "game_count": 87
     }
   ],
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-11T19:46:05.948676+00:00",
+      "last_updated": "2026-12-12T18:20:14.260841+00:00",
       "games": [
         {
           "appid": 20,
@@ -284,7 +284,7 @@
         {
           "appid": 227300,
           "name": "Euro Truck Simulator 2",
-          "playtime_forever": 674
+          "playtime_forever": 712
         },
         {
           "appid": 235460,
@@ -909,7 +909,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 352
+          "playtime_forever": 375
         },
         {
           "appid": 2695570,
@@ -972,6 +972,11 @@
           "playtime_forever": 8
         },
         {
+          "appid": 3400930,
+          "name": "Guilty as Sock!",
+          "playtime_forever": 43
+        },
+        {
           "appid": 3478870,
           "name": "GeoGuessr Steam Edition",
           "playtime_forever": 14
@@ -992,6 +997,11 @@
           "playtime_forever": 0
         },
         {
+          "appid": 3844970,
+          "name": "Burglin' Gnomes",
+          "playtime_forever": 0
+        },
+        {
           "appid": 3902430,
           "name": "War of Dots",
           "playtime_forever": 313
@@ -1005,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-11T19:46:07.243532+00:00",
+      "last_updated": "2026-12-12T18:20:15.489493+00:00",
       "games": [
         {
           "appid": 730,
@@ -1110,12 +1120,22 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 95
+          "playtime_forever": 187
+        },
+        {
+          "appid": 3400930,
+          "name": "Guilty as Sock!",
+          "playtime_forever": 44
         },
         {
           "appid": 3527290,
           "name": "PEAK",
           "playtime_forever": 529
+        },
+        {
+          "appid": 3844970,
+          "name": "Burglin' Gnomes",
+          "playtime_forever": 0
         },
         {
           "appid": 3902430,
@@ -1126,7 +1146,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-11T19:46:08.527423+00:00",
+      "last_updated": "2026-12-12T18:20:16.695491+00:00",
       "games": [
         {
           "appid": 730,
@@ -1161,7 +1181,7 @@
         {
           "appid": 553850,
           "name": "HELLDIVERS™ 2",
-          "playtime_forever": 4282
+          "playtime_forever": 4359
         },
         {
           "appid": 578080,
@@ -1201,7 +1221,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 402
+          "playtime_forever": 469
         },
         {
           "appid": 2551020,
@@ -1212,6 +1232,11 @@
           "appid": 2719940,
           "name": "The Bonerooms",
           "playtime_forever": 176
+        },
+        {
+          "appid": 3400930,
+          "name": "Guilty as Sock!",
+          "playtime_forever": 26
         },
         {
           "appid": 3527290,
@@ -1232,7 +1257,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-11T19:46:09.788371+00:00",
+      "last_updated": "2026-12-12T18:20:17.851291+00:00",
       "games": [
         {
           "appid": 730,
@@ -1272,7 +1297,7 @@
         {
           "appid": 304430,
           "name": "INSIDE",
-          "playtime_forever": 56
+          "playtime_forever": 288
         },
         {
           "appid": 322170,
@@ -1352,7 +1377,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 1155
+          "playtime_forever": 1242
         },
         {
           "appid": 2881650,
@@ -1360,9 +1385,19 @@
           "playtime_forever": 203
         },
         {
+          "appid": 3400930,
+          "name": "Guilty as Sock!",
+          "playtime_forever": 37
+        },
+        {
           "appid": 3527290,
           "name": "PEAK",
           "playtime_forever": 1170
+        },
+        {
+          "appid": 3844970,
+          "name": "Burglin' Gnomes",
+          "playtime_forever": 0
         },
         {
           "appid": 3902430,
@@ -1373,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-11T19:46:11.151364+00:00",
+      "last_updated": "2026-12-12T18:20:19.133375+00:00",
       "games": [
         {
           "appid": 500,
@@ -1548,7 +1583,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2170
+          "playtime_forever": 2198
         },
         {
           "appid": 978520,
@@ -1583,7 +1618,7 @@
         {
           "appid": 1229490,
           "name": "ULTRAKILL",
-          "playtime_forever": 1192
+          "playtime_forever": 1216
         },
         {
           "appid": 1252780,
@@ -1708,7 +1743,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 44
+          "playtime_forever": 136
         },
         {
           "appid": 2551020,
@@ -1736,6 +1771,11 @@
           "playtime_forever": 30
         },
         {
+          "appid": 2835570,
+          "name": "Buckshot Roulette",
+          "playtime_forever": 33
+        },
+        {
           "appid": 2918150,
           "name": "ONE PIECE Bounty Rush",
           "playtime_forever": 124
@@ -1756,6 +1796,11 @@
           "playtime_forever": 7359
         },
         {
+          "appid": 3400930,
+          "name": "Guilty as Sock!",
+          "playtime_forever": 39
+        },
+        {
           "appid": 3478870,
           "name": "GeoGuessr Steam Edition",
           "playtime_forever": 9
@@ -1769,6 +1814,11 @@
           "appid": 3837340,
           "name": "FINAL FANTASY VII",
           "playtime_forever": 83
+        },
+        {
+          "appid": 3844970,
+          "name": "Burglin' Gnomes",
+          "playtime_forever": 4
         },
         {
           "appid": 3948120,

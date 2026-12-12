@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-11T19:46:12.153312+00:00",
+  "updated_at": "2026-12-12T18:20:20.136751+00:00",
   "games": [
     {
       "appid": 2494960,
       "name": "Bopl Battle Demo",
+      "owner_count": 5,
+      "owners": [
+        "Xeno von Faw",
+        "Leaf",
+        "Mini",
+        "buluttanu3",
+        "Kuzucuk"
+      ]
+    },
+    {
+      "appid": 3400930,
+      "name": "Guilty as Sock!",
       "owner_count": 5,
       "owners": [
         "Xeno von Faw",
@@ -45,6 +57,17 @@
         "Leaf",
         "Mini",
         "buluttanu3"
+      ]
+    },
+    {
+      "appid": 3844970,
+      "name": "Burglin' Gnomes",
+      "owner_count": 4,
+      "owners": [
+        "Xeno von Faw",
+        "Leaf",
+        "buluttanu3",
+        "Kuzucuk"
       ]
     },
     {
@@ -757,6 +780,14 @@
       "owner_count": 1,
       "owners": [
         "Xeno von Faw"
+      ]
+    },
+    {
+      "appid": 2835570,
+      "name": "Buckshot Roulette",
+      "owner_count": 1,
+      "owners": [
+        "Kuzucuk"
       ]
     },
     {
