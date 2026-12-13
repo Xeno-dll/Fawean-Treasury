@@ -16,7 +16,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 25
+      "game_count": 24
     },
     {
       "id": "mini",
@@ -25,7 +25,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 21
+      "game_count": 22
     },
     {
       "id": "eray",
@@ -34,7 +34,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 29
+      "game_count": 28
     },
     {
       "id": "kuzucuk",
@@ -43,13 +43,13 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 87
+      "game_count": 86
     }
   ],
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-12T18:20:14.260841+00:00",
+      "last_updated": "2026-12-13T17:51:59.378199+00:00",
       "games": [
         {
           "appid": 20,
@@ -999,7 +999,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 0
+          "playtime_forever": 231
         },
         {
           "appid": 3902430,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-12T18:20:15.489493+00:00",
+      "last_updated": "2026-12-13T17:52:00.585931+00:00",
       "games": [
         {
           "appid": 730,
@@ -1123,11 +1123,6 @@
           "playtime_forever": 187
         },
         {
-          "appid": 3400930,
-          "name": "Guilty as Sock!",
-          "playtime_forever": 44
-        },
-        {
           "appid": 3527290,
           "name": "PEAK",
           "playtime_forever": 529
@@ -1135,7 +1130,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 0
+          "playtime_forever": 286
         },
         {
           "appid": 3902430,
@@ -1146,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-12T18:20:16.695491+00:00",
+      "last_updated": "2026-12-13T17:52:01.781728+00:00",
       "games": [
         {
           "appid": 730,
@@ -1249,6 +1244,11 @@
           "playtime_forever": 43
         },
         {
+          "appid": 3844970,
+          "name": "Burglin' Gnomes",
+          "playtime_forever": 60
+        },
+        {
           "appid": 3902430,
           "name": "War of Dots",
           "playtime_forever": 658
@@ -1257,7 +1257,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-12T18:20:17.851291+00:00",
+      "last_updated": "2026-12-13T17:52:03.015908+00:00",
       "games": [
         {
           "appid": 730,
@@ -1272,7 +1272,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 4850
+          "playtime_forever": 4882
         },
         {
           "appid": 204450,
@@ -1352,7 +1352,7 @@
         {
           "appid": 1281930,
           "name": "tModLoader",
-          "playtime_forever": 141
+          "playtime_forever": 161
         },
         {
           "appid": 1515950,
@@ -1385,11 +1385,6 @@
           "playtime_forever": 203
         },
         {
-          "appid": 3400930,
-          "name": "Guilty as Sock!",
-          "playtime_forever": 37
-        },
-        {
           "appid": 3527290,
           "name": "PEAK",
           "playtime_forever": 1170
@@ -1397,7 +1392,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 0
+          "playtime_forever": 291
         },
         {
           "appid": 3902430,
@@ -1408,7 +1403,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-12T18:20:19.133375+00:00",
+      "last_updated": "2026-12-13T17:52:04.235579+00:00",
       "games": [
         {
           "appid": 500,
@@ -1583,7 +1578,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2198
+          "playtime_forever": 2213
         },
         {
           "appid": 978520,
@@ -1796,11 +1791,6 @@
           "playtime_forever": 7359
         },
         {
-          "appid": 3400930,
-          "name": "Guilty as Sock!",
-          "playtime_forever": 39
-        },
-        {
           "appid": 3478870,
           "name": "GeoGuessr Steam Edition",
           "playtime_forever": 9
@@ -1818,7 +1808,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 4
+          "playtime_forever": 287
         },
         {
           "appid": 3948120,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:20:20.136751+00:00",
+  "updated_at": "2026-12-13T17:52:05.237909+00:00",
   "games": [
     {
       "appid": 2494960,
@@ -14,8 +14,8 @@
       ]
     },
     {
-      "appid": 3400930,
-      "name": "Guilty as Sock!",
+      "appid": 3844970,
+      "name": "Burglin' Gnomes",
       "owner_count": 5,
       "owners": [
         "Xeno von Faw",
@@ -57,17 +57,6 @@
         "Leaf",
         "Mini",
         "buluttanu3"
-      ]
-    },
-    {
-      "appid": 3844970,
-      "name": "Burglin' Gnomes",
-      "owner_count": 4,
-      "owners": [
-        "Xeno von Faw",
-        "Leaf",
-        "buluttanu3",
-        "Kuzucuk"
       ]
     },
     {
@@ -393,6 +382,15 @@
       "owners": [
         "Xeno von Faw",
         "buluttanu3"
+      ]
+    },
+    {
+      "appid": 3400930,
+      "name": "Guilty as Sock!",
+      "owner_count": 2,
+      "owners": [
+        "Xeno von Faw",
+        "Mini"
       ]
     },
     {
