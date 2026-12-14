@@ -25,7 +25,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 22
+      "game_count": 23
     },
     {
       "id": "eray",
@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-13T17:51:59.378199+00:00",
+      "last_updated": "2026-12-14T19:24:37.543772+00:00",
       "games": [
         {
           "appid": 20,
@@ -874,7 +874,7 @@
         {
           "appid": 1966720,
           "name": "Lethal Company",
-          "playtime_forever": 814
+          "playtime_forever": 827
         },
         {
           "appid": 1973040,
@@ -999,7 +999,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 231
+          "playtime_forever": 268
         },
         {
           "appid": 3902430,
@@ -1015,12 +1015,12 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-13T17:52:00.585931+00:00",
+      "last_updated": "2026-12-14T19:24:38.807820+00:00",
       "games": [
         {
           "appid": 730,
           "name": "Counter-Strike 2",
-          "playtime_forever": 5548
+          "playtime_forever": 5566
         },
         {
           "appid": 4000,
@@ -1030,7 +1030,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 305
+          "playtime_forever": 313
         },
         {
           "appid": 108600,
@@ -1100,7 +1100,7 @@
         {
           "appid": 1281930,
           "name": "tModLoader",
-          "playtime_forever": 39
+          "playtime_forever": 46
         },
         {
           "appid": 1677740,
@@ -1130,7 +1130,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 286
+          "playtime_forever": 322
         },
         {
           "appid": 3902430,
@@ -1141,12 +1141,17 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-13T17:52:01.781728+00:00",
+      "last_updated": "2026-12-14T19:24:40.091299+00:00",
       "games": [
         {
           "appid": 730,
           "name": "Counter-Strike 2",
           "playtime_forever": 1327
+        },
+        {
+          "appid": 105600,
+          "name": "Terraria",
+          "playtime_forever": 0
         },
         {
           "appid": 291550,
@@ -1246,7 +1251,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 60
+          "playtime_forever": 92
         },
         {
           "appid": 3902430,
@@ -1257,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-13T17:52:03.015908+00:00",
+      "last_updated": "2026-12-14T19:24:41.367418+00:00",
       "games": [
         {
           "appid": 730,
@@ -1272,7 +1277,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 4882
+          "playtime_forever": 4919
         },
         {
           "appid": 204450,
@@ -1352,7 +1357,7 @@
         {
           "appid": 1281930,
           "name": "tModLoader",
-          "playtime_forever": 161
+          "playtime_forever": 162
         },
         {
           "appid": 1515950,
@@ -1387,12 +1392,12 @@
         {
           "appid": 3527290,
           "name": "PEAK",
-          "playtime_forever": 1170
+          "playtime_forever": 1185
         },
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 291
+          "playtime_forever": 325
         },
         {
           "appid": 3902430,
@@ -1403,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-13T17:52:04.235579+00:00",
+      "last_updated": "2026-12-14T19:24:42.674670+00:00",
       "games": [
         {
           "appid": 500,
@@ -1613,7 +1618,7 @@
         {
           "appid": 1229490,
           "name": "ULTRAKILL",
-          "playtime_forever": 1216
+          "playtime_forever": 1224
         },
         {
           "appid": 1252780,
@@ -1768,7 +1773,7 @@
         {
           "appid": 2835570,
           "name": "Buckshot Roulette",
-          "playtime_forever": 33
+          "playtime_forever": 75
         },
         {
           "appid": 2918150,
@@ -1798,7 +1803,7 @@
         {
           "appid": 3527290,
           "name": "PEAK",
-          "playtime_forever": 1909
+          "playtime_forever": 1937
         },
         {
           "appid": 3837340,
@@ -1808,7 +1813,7 @@
         {
           "appid": 3844970,
           "name": "Burglin' Gnomes",
-          "playtime_forever": 287
+          "playtime_forever": 320
         },
         {
           "appid": 3948120,

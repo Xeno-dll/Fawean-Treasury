@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:52:05.237909+00:00",
+  "updated_at": "2026-12-14T19:24:43.676592+00:00",
   "games": [
     {
       "appid": 2494960,
@@ -181,6 +181,16 @@
         "Xeno von Faw",
         "Leaf",
         "Kuzucuk"
+      ]
+    },
+    {
+      "appid": 105600,
+      "name": "Terraria",
+      "owner_count": 3,
+      "owners": [
+        "Leaf",
+        "Mini",
+        "buluttanu3"
       ]
     },
     {
@@ -517,15 +527,6 @@
       "owners": [
         "Xeno von Faw",
         "Kuzucuk"
-      ]
-    },
-    {
-      "appid": 105600,
-      "name": "Terraria",
-      "owner_count": 2,
-      "owners": [
-        "Leaf",
-        "buluttanu3"
       ]
     },
     {
