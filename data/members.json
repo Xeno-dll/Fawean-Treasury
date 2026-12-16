@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-15T23:13:38.596436+00:00",
+      "last_updated": "2026-12-16T14:27:53.650114+00:00",
       "games": [
         {
           "appid": 20,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-15T23:13:39.770912+00:00",
+      "last_updated": "2026-12-16T14:27:54.804238+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-15T23:13:41.049697+00:00",
+      "last_updated": "2026-12-16T14:27:55.968058+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-15T23:13:42.326981+00:00",
+      "last_updated": "2026-12-16T14:27:57.155547+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-15T23:13:46.924581+00:00",
+      "last_updated": "2026-12-16T14:27:58.343157+00:00",
       "games": [
         {
           "appid": 500,
