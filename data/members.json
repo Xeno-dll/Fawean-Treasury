@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-16T14:27:53.650114+00:00",
+      "last_updated": "2026-12-17T09:55:56.500490+00:00",
       "games": [
         {
           "appid": 20,
@@ -909,7 +909,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 375
+          "playtime_forever": 465
         },
         {
           "appid": 2695570,
@@ -1015,12 +1015,12 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-16T14:27:54.804238+00:00",
+      "last_updated": "2026-12-17T09:55:57.701172+00:00",
       "games": [
         {
           "appid": 730,
           "name": "Counter-Strike 2",
-          "playtime_forever": 5602
+          "playtime_forever": 5903
         },
         {
           "appid": 4000,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-16T14:27:55.968058+00:00",
+      "last_updated": "2026-12-17T09:55:58.901836+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-16T14:27:57.155547+00:00",
+      "last_updated": "2026-12-17T09:56:00.108263+00:00",
       "games": [
         {
           "appid": 730,
@@ -1277,7 +1277,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 5078
+          "playtime_forever": 5091
         },
         {
           "appid": 204450,
@@ -1382,7 +1382,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 1242
+          "playtime_forever": 1294
         },
         {
           "appid": 2881650,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-16T14:27:58.343157+00:00",
+      "last_updated": "2026-12-17T09:56:01.304973+00:00",
       "games": [
         {
           "appid": 500,
@@ -1583,7 +1583,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2213
+          "playtime_forever": 2337
         },
         {
           "appid": 978520,
@@ -1618,7 +1618,7 @@
         {
           "appid": 1229490,
           "name": "ULTRAKILL",
-          "playtime_forever": 1268
+          "playtime_forever": 1271
         },
         {
           "appid": 1252780,
@@ -1743,7 +1743,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 136
+          "playtime_forever": 173
         },
         {
           "appid": 2551020,
@@ -1773,7 +1773,7 @@
         {
           "appid": 2835570,
           "name": "Buckshot Roulette",
-          "playtime_forever": 75
+          "playtime_forever": 78
         },
         {
           "appid": 2918150,
