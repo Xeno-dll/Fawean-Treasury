@@ -43,13 +43,13 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 86
+      "game_count": 90
     }
   ],
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-17T09:55:56.500490+00:00",
+      "last_updated": "2026-12-18T09:40:29.552445+00:00",
       "games": [
         {
           "appid": 20,
@@ -479,7 +479,7 @@
         {
           "appid": 448510,
           "name": "Overcooked",
-          "playtime_forever": 11
+          "playtime_forever": 17
         },
         {
           "appid": 453090,
@@ -909,7 +909,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 465
+          "playtime_forever": 548
         },
         {
           "appid": 2695570,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-17T09:55:57.701172+00:00",
+      "last_updated": "2026-12-18T09:40:30.835411+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-17T09:55:58.901836+00:00",
+      "last_updated": "2026-12-18T09:40:32.096117+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-17T09:56:00.108263+00:00",
+      "last_updated": "2026-12-18T09:40:33.270987+00:00",
       "games": [
         {
           "appid": 730,
@@ -1342,7 +1342,7 @@
         {
           "appid": 1174180,
           "name": "Red Dead Redemption 2",
-          "playtime_forever": 111
+          "playtime_forever": 297
         },
         {
           "appid": 1262560,
@@ -1382,7 +1382,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 1294
+          "playtime_forever": 1356
         },
         {
           "appid": 2881650,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-17T09:56:01.304973+00:00",
+      "last_updated": "2026-12-18T09:40:34.648074+00:00",
       "games": [
         {
           "appid": 500,
@@ -1436,6 +1436,11 @@
           "playtime_forever": 0
         },
         {
+          "appid": 105600,
+          "name": "Terraria",
+          "playtime_forever": 18
+        },
+        {
           "appid": 219150,
           "name": "Hotline Miami",
           "playtime_forever": 16
@@ -1451,9 +1456,19 @@
           "playtime_forever": 22
         },
         {
+          "appid": 227300,
+          "name": "Euro Truck Simulator 2",
+          "playtime_forever": 0
+        },
+        {
           "appid": 242760,
           "name": "The Forest",
           "playtime_forever": 2
+        },
+        {
+          "appid": 244210,
+          "name": "Assetto Corsa",
+          "playtime_forever": 0
         },
         {
           "appid": 246620,
@@ -1503,6 +1518,11 @@
         {
           "appid": 410110,
           "name": "12 is Better Than 6",
+          "playtime_forever": 0
+        },
+        {
+          "appid": 433340,
+          "name": "Slime Rancher",
           "playtime_forever": 0
         },
         {
@@ -1583,7 +1603,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2337
+          "playtime_forever": 2439
         },
         {
           "appid": 978520,
@@ -1743,7 +1763,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 173
+          "playtime_forever": 210
         },
         {
           "appid": 2551020,
@@ -1828,7 +1848,7 @@
         {
           "appid": 4255580,
           "name": "Mouse X",
-          "playtime_forever": 1365
+          "playtime_forever": 1366
         },
         {
           "appid": 4704690,
