@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-18T09:40:29.552445+00:00",
+      "last_updated": "2026-12-19T09:16:48.689132+00:00",
       "games": [
         {
           "appid": 20,
@@ -719,7 +719,7 @@
         {
           "appid": 1158310,
           "name": "Crusader Kings III",
-          "playtime_forever": 2620
+          "playtime_forever": 2710
         },
         {
           "appid": 1204050,
@@ -909,7 +909,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 548
+          "playtime_forever": 619
         },
         {
           "appid": 2695570,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-18T09:40:30.835411+00:00",
+      "last_updated": "2026-12-19T09:16:49.865063+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-18T09:40:32.096117+00:00",
+      "last_updated": "2026-12-19T09:16:51.035550+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-18T09:40:33.270987+00:00",
+      "last_updated": "2026-12-19T09:16:52.352176+00:00",
       "games": [
         {
           "appid": 730,
@@ -1277,7 +1277,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 5091
+          "playtime_forever": 5095
         },
         {
           "appid": 204450,
@@ -1342,7 +1342,7 @@
         {
           "appid": 1174180,
           "name": "Red Dead Redemption 2",
-          "playtime_forever": 297
+          "playtime_forever": 709
         },
         {
           "appid": 1262560,
@@ -1357,7 +1357,7 @@
         {
           "appid": 1281930,
           "name": "tModLoader",
-          "playtime_forever": 162
+          "playtime_forever": 167
         },
         {
           "appid": 1515950,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-18T09:40:34.648074+00:00",
+      "last_updated": "2026-12-19T09:16:53.634904+00:00",
       "games": [
         {
           "appid": 500,
@@ -1438,7 +1438,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 18
+          "playtime_forever": 66
         },
         {
           "appid": 219150,
@@ -1458,7 +1458,7 @@
         {
           "appid": 227300,
           "name": "Euro Truck Simulator 2",
-          "playtime_forever": 0
+          "playtime_forever": 42
         },
         {
           "appid": 242760,
@@ -1603,7 +1603,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2439
+          "playtime_forever": 2736
         },
         {
           "appid": 978520,
@@ -1763,7 +1763,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 210
+          "playtime_forever": 280
         },
         {
           "appid": 2551020,
