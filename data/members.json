@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-19T09:16:48.689132+00:00",
+      "last_updated": "2026-12-20T09:26:31.313898+00:00",
       "games": [
         {
           "appid": 20,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-19T09:16:49.865063+00:00",
+      "last_updated": "2026-12-20T09:26:32.497139+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-19T09:16:51.035550+00:00",
+      "last_updated": "2026-12-20T09:26:33.729961+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-19T09:16:52.352176+00:00",
+      "last_updated": "2026-12-20T09:26:34.901288+00:00",
       "games": [
         {
           "appid": 730,
@@ -1277,7 +1277,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 5095
+          "playtime_forever": 5108
         },
         {
           "appid": 204450,
@@ -1342,7 +1342,7 @@
         {
           "appid": 1174180,
           "name": "Red Dead Redemption 2",
-          "playtime_forever": 709
+          "playtime_forever": 1122
         },
         {
           "appid": 1262560,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-19T09:16:53.634904+00:00",
+      "last_updated": "2026-12-20T09:26:36.176462+00:00",
       "games": [
         {
           "appid": 500,
@@ -1603,7 +1603,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 2736
+          "playtime_forever": 2765
         },
         {
           "appid": 978520,
