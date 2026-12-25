@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-24T10:27:31.160006+00:00",
+      "last_updated": "2026-12-25T10:39:13.292866+00:00",
       "games": [
         {
           "appid": 20,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-24T10:27:32.280351+00:00",
+      "last_updated": "2026-12-25T10:39:14.469099+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-24T10:27:33.439808+00:00",
+      "last_updated": "2026-12-25T10:39:15.654957+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-24T10:27:34.583692+00:00",
+      "last_updated": "2026-12-25T10:39:16.824037+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-24T10:27:35.784703+00:00",
+      "last_updated": "2026-12-25T10:39:18.076340+00:00",
       "games": [
         {
           "appid": 500,
@@ -1438,7 +1438,7 @@
         {
           "appid": 105600,
           "name": "Terraria",
-          "playtime_forever": 66
+          "playtime_forever": 69
         },
         {
           "appid": 219150,
@@ -1603,7 +1603,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 3041
+          "playtime_forever": 3112
         },
         {
           "appid": 978520,
