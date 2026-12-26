@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-25T10:39:13.292866+00:00",
+      "last_updated": "2026-12-26T10:05:54.557475+00:00",
       "games": [
         {
           "appid": 20,
@@ -954,7 +954,7 @@
         {
           "appid": 2920570,
           "name": "Dale & Dawson Stationery Supplies",
-          "playtime_forever": 21
+          "playtime_forever": 39
         },
         {
           "appid": 2990600,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-25T10:39:14.469099+00:00",
+      "last_updated": "2026-12-26T10:05:55.691414+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-25T10:39:15.654957+00:00",
+      "last_updated": "2026-12-26T10:05:56.953249+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-25T10:39:16.824037+00:00",
+      "last_updated": "2026-12-26T10:05:58.154388+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-25T10:39:18.076340+00:00",
+      "last_updated": "2026-12-26T10:05:59.318737+00:00",
       "games": [
         {
           "appid": 500,
