@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-26T10:05:54.557475+00:00",
+      "last_updated": "2026-12-27T10:21:59.729535+00:00",
       "games": [
         {
           "appid": 20,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-26T10:05:55.691414+00:00",
+      "last_updated": "2026-12-27T10:22:00.897453+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-26T10:05:56.953249+00:00",
+      "last_updated": "2026-12-27T10:22:02.228162+00:00",
       "games": [
         {
           "appid": 730,
@@ -1181,7 +1181,7 @@
         {
           "appid": 553850,
           "name": "HELLDIVERS™ 2",
-          "playtime_forever": 4593
+          "playtime_forever": 4634
         },
         {
           "appid": 578080,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-26T10:05:58.154388+00:00",
+      "last_updated": "2026-12-27T10:22:03.417239+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-26T10:05:59.318737+00:00",
+      "last_updated": "2026-12-27T10:22:04.578715+00:00",
       "games": [
         {
           "appid": 500,
@@ -1748,7 +1748,7 @@
         {
           "appid": 2021910,
           "name": "FPS Chess",
-          "playtime_forever": 171
+          "playtime_forever": 172
         },
         {
           "appid": 2084050,
