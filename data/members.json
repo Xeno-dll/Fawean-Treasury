@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-27T10:21:59.729535+00:00",
+      "last_updated": "2026-12-28T11:37:33.638812+00:00",
       "games": [
         {
           "appid": 20,
@@ -294,7 +294,7 @@
         {
           "appid": 236850,
           "name": "Europa Universalis IV",
-          "playtime_forever": 15674
+          "playtime_forever": 15679
         },
         {
           "appid": 240720,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-27T10:22:00.897453+00:00",
+      "last_updated": "2026-12-28T11:37:34.726702+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-27T10:22:02.228162+00:00",
+      "last_updated": "2026-12-28T11:37:35.809691+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-27T10:22:03.417239+00:00",
+      "last_updated": "2026-12-28T11:37:36.907020+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-27T10:22:04.578715+00:00",
+      "last_updated": "2026-12-28T11:37:38.000908+00:00",
       "games": [
         {
           "appid": 500,
