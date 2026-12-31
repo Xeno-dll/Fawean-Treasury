@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-30T10:49:18.482028+00:00",
+      "last_updated": "2026-12-31T11:01:34.362512+00:00",
       "games": [
         {
           "appid": 20,
@@ -909,7 +909,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 619
+          "playtime_forever": 715
         },
         {
           "appid": 2695570,
@@ -984,7 +984,7 @@
         {
           "appid": 3527290,
           "name": "PEAK",
-          "playtime_forever": 910
+          "playtime_forever": 931
         },
         {
           "appid": 3706810,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-30T10:49:19.741131+00:00",
+      "last_updated": "2026-12-31T11:01:35.484572+00:00",
       "games": [
         {
           "appid": 730,
@@ -1141,7 +1141,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-30T10:49:20.856898+00:00",
+      "last_updated": "2026-12-31T11:01:36.620211+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1262,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-30T10:49:22.045316+00:00",
+      "last_updated": "2026-12-31T11:01:37.747432+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1408,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-30T10:49:23.171802+00:00",
+      "last_updated": "2026-12-31T11:01:39.074991+00:00",
       "games": [
         {
           "appid": 500,
@@ -1603,7 +1603,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 3112
+          "playtime_forever": 3177
         },
         {
           "appid": 978520,
@@ -1763,7 +1763,7 @@
         {
           "appid": 2494960,
           "name": "Bopl Battle Demo",
-          "playtime_forever": 280
+          "playtime_forever": 282
         },
         {
           "appid": 2551020,
@@ -1823,7 +1823,7 @@
         {
           "appid": 3527290,
           "name": "PEAK",
-          "playtime_forever": 1937
+          "playtime_forever": 1958
         },
         {
           "appid": 3837340,
