@@ -16,7 +16,7 @@
       "avatar": "",
       "registered": "2026-12-02",
       "status": "available",
-      "game_count": 24
+      "game_count": 25
     },
     {
       "id": "mini",
@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2026-12-31T11:01:34.362512+00:00",
+      "last_updated": "2027-01-01T11:10:32.380707+00:00",
       "games": [
         {
           "appid": 20,
@@ -439,7 +439,7 @@
         {
           "appid": 394360,
           "name": "Hearts of Iron IV",
-          "playtime_forever": 55371
+          "playtime_forever": 55519
         },
         {
           "appid": 405640,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2026-12-31T11:01:35.484572+00:00",
+      "last_updated": "2027-01-01T11:10:33.573252+00:00",
       "games": [
         {
           "appid": 730,
@@ -1103,6 +1103,11 @@
           "playtime_forever": 46
         },
         {
+          "appid": 1659040,
+          "name": "HITMAN World of Assassination",
+          "playtime_forever": 104
+        },
+        {
           "appid": 1677740,
           "name": "Stumble Guys",
           "playtime_forever": 152
@@ -1141,7 +1146,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2026-12-31T11:01:36.620211+00:00",
+      "last_updated": "2027-01-01T11:10:34.748714+00:00",
       "games": [
         {
           "appid": 730,
@@ -1262,7 +1267,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2026-12-31T11:01:37.747432+00:00",
+      "last_updated": "2027-01-01T11:10:35.916599+00:00",
       "games": [
         {
           "appid": 730,
@@ -1408,7 +1413,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2026-12-31T11:01:39.074991+00:00",
+      "last_updated": "2027-01-01T11:10:37.107886+00:00",
       "games": [
         {
           "appid": 500,

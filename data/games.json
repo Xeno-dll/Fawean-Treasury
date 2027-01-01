@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:01:40.077667+00:00",
+  "updated_at": "2027-01-01T11:10:38.110427+00:00",
   "games": [
     {
       "appid": 2494960,
@@ -1287,6 +1287,14 @@
       "owner_count": 1,
       "owners": [
         "Xeno von Faw"
+      ]
+    },
+    {
+      "appid": 1659040,
+      "name": "HITMAN World of Assassination",
+      "owner_count": 1,
+      "owners": [
+        "Leaf"
       ]
     },
     {
