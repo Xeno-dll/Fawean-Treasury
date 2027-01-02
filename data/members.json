@@ -49,7 +49,7 @@
   "libraries": {
     "xeno": {
       "status": "available",
-      "last_updated": "2027-01-01T11:10:32.380707+00:00",
+      "last_updated": "2027-01-02T10:28:06.074615+00:00",
       "games": [
         {
           "appid": 20,
@@ -294,7 +294,7 @@
         {
           "appid": 236850,
           "name": "Europa Universalis IV",
-          "playtime_forever": 15679
+          "playtime_forever": 15690
         },
         {
           "appid": 240720,
@@ -439,7 +439,7 @@
         {
           "appid": 394360,
           "name": "Hearts of Iron IV",
-          "playtime_forever": 55519
+          "playtime_forever": 55544
         },
         {
           "appid": 405640,
@@ -1015,7 +1015,7 @@
     },
     "leaf": {
       "status": "available",
-      "last_updated": "2027-01-01T11:10:33.573252+00:00",
+      "last_updated": "2027-01-02T10:28:07.260910+00:00",
       "games": [
         {
           "appid": 730,
@@ -1105,7 +1105,7 @@
         {
           "appid": 1659040,
           "name": "HITMAN World of Assassination",
-          "playtime_forever": 104
+          "playtime_forever": 294
         },
         {
           "appid": 1677740,
@@ -1146,7 +1146,7 @@
     },
     "mini": {
       "status": "available",
-      "last_updated": "2027-01-01T11:10:34.748714+00:00",
+      "last_updated": "2027-01-02T10:28:08.578642+00:00",
       "games": [
         {
           "appid": 730,
@@ -1267,7 +1267,7 @@
     },
     "eray": {
       "status": "available",
-      "last_updated": "2027-01-01T11:10:35.916599+00:00",
+      "last_updated": "2027-01-02T10:28:09.778738+00:00",
       "games": [
         {
           "appid": 730,
@@ -1413,7 +1413,7 @@
     },
     "kuzucuk": {
       "status": "available",
-      "last_updated": "2027-01-01T11:10:37.107886+00:00",
+      "last_updated": "2027-01-02T10:28:11.123048+00:00",
       "games": [
         {
           "appid": 500,
@@ -1608,7 +1608,7 @@
         {
           "appid": 960090,
           "name": "Bloons TD 6",
-          "playtime_forever": 3177
+          "playtime_forever": 3665
         },
         {
           "appid": 978520,
